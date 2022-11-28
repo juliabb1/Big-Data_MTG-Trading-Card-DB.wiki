@@ -39,14 +39,12 @@ Next, the MTG data will be exported to an end-user MySQL database.
 | add_partition_mtg_foreign_cards_table | Task to Task to add a partition into the hiveSQL table mtg_foreign_cards. It will be partitioned after the date |
 
 ### End Path
-
 #### Tasks involving reduced_cards table in Hive
 | Task ID | description |
 | -- | -- |
 | drop_reduced_hiveSQL_cards_table | Task to drop the hive table reduced_cards if it exists |
 | create_hiveSQL_cards_reduced | Task to create the hive table cards_reduced |
 | hivSQL_write_cards_reduced_table | Task to overwrite the hive table cards_reduced. It will contain all the German mtg cards with an available imageUrl |
-
 
 #### Tasks involving the export of the data from Hive to MySQL 
 | Task ID | description |
