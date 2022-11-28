@@ -7,4 +7,4 @@ Click here to find the documentation on
 Click here to find the script to
 - All Airflow DAGs and Python Files: [DAGs & Python files](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/wiki/Airflow-DAGs)
 - All DDLs: [DDLs](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/wiki/DDLs)
-- All Downloads or other external applications: [downloads](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/wiki/Downloads)
+- All Downloads or other external applications: [Downloads](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/wiki/Downloads)
