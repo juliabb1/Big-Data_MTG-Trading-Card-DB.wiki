@@ -1,1 +1,1 @@
--
+[Magic DAG](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/blob/master/airflow/Magic.py)
