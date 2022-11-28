@@ -11,8 +11,9 @@ Next, the MTG data will be exported to an end-user MySQL database.
 ![BigData-Magic_DAG](https://user-images.githubusercontent.com/75852544/204385876-4b51e3b6-4aa0-493c-b4cc-7c2ebf32cf21.png)
 
 ## The Airflow Tasks in details
-
 ### Beginning Path
+Creating and emptying directories in airflow.
+Downloading all mtg cards from the API and adding JAR dependencies.
 | Task ID | description |
 | -- | -- |
 | create_import_directory | Task to create the directory "mtg" in "home/airflow" |
@@ -20,7 +21,9 @@ Next, the MTG data will be exported to an end-user MySQL database.
 | download_mtg_cards | Task to download all mtg_cards and mtg_foreign_cards |
 | add_JAR_dependencies | Task to add Jar dependencies. Expand the functionality of commands on a hive db |
 
-### Path for mtg cards (non Foreign, English only)
+### Path for mtg cards (non foreign cards, English only)
+Make directories in HDFS partitioned by the current date and load the downloaded mtg cards into a partitioned hive table.
+The table is also partitioned by the current date.
 | Task ID | description |
 | -- | -- |
 | mkdir_hdfs_mtg_cards_dir | Task to create a directory ('/user/hadoop/mtg/raw/mtg_cards/[year]/[month]/[day]/') in the hdfs for the mtg cards |
@@ -30,6 +33,8 @@ Next, the MTG data will be exported to an end-user MySQL database.
 | add_partition_mtg_cards_table | Task to Task to add a partition into the hiveSQL table mtg_cards. It will be partitioned after the date |
 
 ### Path for mtg foreign cards (non English only)
+Make directories in HDFS partitioned by the current date and load the downloaded mtg foreign cards into a partitioned hive table.
+The table is also partitioned by the current date.
 | Task ID | description |
 | -- | -- |
 | mkdir_hdfs_foreign_cards_dir | Task to create a directory ('/user/hadoop/mtg/raw/mtg_foreign_cards/[year]/[month]/[date]') in the hdfs for the mtg foreign cards |
@@ -39,6 +44,9 @@ Next, the MTG data will be exported to an end-user MySQL database.
 | add_partition_mtg_foreign_cards_table | Task to Task to add a partition into the hiveSQL table mtg_foreign_cards. It will be partitioned after the date |
 
 ### End Path
+Creates a reduced_cards table in Hive with the enhanced data.
+The table only containing German cards and their name, multiverseid and imageUrl. 
+The imageUrl can't be empty.
 #### Tasks involving reduced_cards table in Hive
 | Task ID | description |
 | -- | -- |
@@ -47,6 +55,9 @@ Next, the MTG data will be exported to an end-user MySQL database.
 | hivSQL_write_cards_reduced_table | Task to overwrite the hive table cards_reduced. It will contain all the German mtg cards with an available imageUrl |
 
 #### Tasks involving the export of the data from Hive to MySQL 
+Creates a mtg_cards table in MySQL with the enhanced data.
+The table only containing German cards and their name, multiverseid and imageUrl. 
+The imageUrl can't be empty.
 | Task ID | description |
 | -- | -- |
 | mySQL_create_mtg_database | Task to create a mysql database called mtg |
