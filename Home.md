@@ -1,8 +1,8 @@
 Welcome to the Big-Data_MTG-Trading-Card-DB wiki!
 
 Click here to find the documentation on
-- the setup: [Setup](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/blob/master/Big_Data_Doku.docx)
-- the DAG Tasks: [DAG Tasks](https://github.com/juliabb1/Big-Data_MTG-Trading-Card-DB/blob/master/Big_Data_Doku.docx)
+- the setup: [Setup](#Setup)
+- the DAG Tasks: [DAG Tasks](#DAG-Tasks)
 
 Click here to find the script to
 - All Airflow DAGs and Python Files: [DAGs & Python files]()
