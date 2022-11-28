@@ -8,7 +8,7 @@ This Data will be optimiced, reduced and cleand and then put into the _final_ di
 Next, the MTG data will be exported to an end-user MySQL database.
 
 ## List of all Airflow Tasks
-![BigData-Magic_DAG](https://user-images.githubusercontent.com/75852544/204384047-968afd90-b3e2-4d21-8048-59328712d657.png)
+![BigData-Magic_DAG](https://user-images.githubusercontent.com/75852544/204385876-4b51e3b6-4aa0-493c-b4cc-7c2ebf32cf21.png)
 
 
 ## The Airflow Tasks in details
