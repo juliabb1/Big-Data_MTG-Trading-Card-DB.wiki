@@ -51,7 +51,7 @@ The imageUrl can't be empty.
 | Task ID | description |
 | -- | -- |
 | drop_reduced_hiveSQL_cards_table | Task to drop the hive table reduced_cards if it exists |
-| create_hiveSQL_cards_reduced | Task to create the hive table cards_reduced |
+| create_hiveSQL_cards_reduced | Task to create the hive table cards_reduced in '/user/hadoop/mtg/final/cards' |
 | hivSQL_write_cards_reduced_table | Task to overwrite the hive table cards_reduced. It will contain all the German mtg cards with an available imageUrl |
 
 #### Tasks involving the export of the data from Hive to MySQL 
