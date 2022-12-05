@@ -8,5 +8,5 @@
 <img src="https://user-images.githubusercontent.com/75852544/205653192-f382ea05-e11a-48dc-9409-b4f155950355.png" width=800>
 
 
-# Technologies
+# Architecture
 <img src="https://user-images.githubusercontent.com/75852544/205654271-de00520b-ae5c-4ddb-9993-e6ae225ca218.png" width=800>
